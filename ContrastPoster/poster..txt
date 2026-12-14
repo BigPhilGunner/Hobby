@@ -1,0 +1,35 @@
+; ============================================================================
+; nanDECK Script: Citadel Contrast Paints (Individual Cards on 50x75cm Sheet)
+; ============================================================================
+UNIT = CM
+PAGE = 50, 75, PORTRAIT, HV
+CARDSIZE = 7.0, 8.0
+DPI = 300
+BORDER = NONE
+
+; --- Paint Data (62 Cards: 61 Contrast Paints + Contrast Medium) ---
+[NAME] = "Bad Moon Yellow"|"Imperial Fist"|"Iyanden Yellow"|"Ironjawz Yellow"|"Nazdreg Yellow"|"Magmadroth Flame"|"Gryph-Hound Orange"|"Baal Red"|"Blood Angels Red"|"Flesh Tearers Red"|"Doomfire Magenta"|"Volupus Pink"|"Sigvald Burgundy"|"Dreadful Visage"|"Magos Purple"|"Shyish Purple"|"Luxion Purple"|"Leviathan Purple"|"Pylar Glacier"|"Briar Queen Chill"|"Aethermatic Blue"|"Frostheart"|"Talassar Blue"|"Stormfiend"|"Celestium Blue"|"Asurmen Blue"|"Ultramarines Blue"|"Leviadon Blue"|"Nighthaunt Gloom"|"Kroxigor Scales"|"Terradon Turquoise"|"Akhelian Green"|"Aeldari Emerald"|"Hexwraith Flame"|"Mantis Warriors Green"|"Gutrippa Flesh"|"Plaguebearer Flesh"|"Militarum Green"|"Warp Lightning"|"Ork Flesh"|"Striking Scorpion Green"|"Karandras Green"|"Creed Camo"|"Dark Angels Green"|"Guilliman Flesh"|"Darkoath Flesh"|"Fyreslayer Flesh"|"Skeleton Horde"|"Aggaros Dunes"|"Snakebite Leather"|"Gore-Grunta Fur"|"Garaghak's Sewer"|"Wyldwood"|"Cygor Brown"|"Apothecary White"|"Gryph-Charger Grey"|"Space Wolves Grey"|"Ratling Grime"|"Basilicanum Grey"|"Black Legion"|"Black Templar"|"Contrast Medium"
+[FAMILY] = "Yellows"|"Yellows"|"Yellows"|"Yellows"|"Yellows"|"Oranges"|"Oranges"|"Reds"|"Reds"|"Reds"|"Pinks & Magentas"|"Pinks & Magentas"|"Pinks & Magentas"|"Purples"|"Purples"|"Purples"|"Purples"|"Purples"|"Blues"|"Blues"|"Blues"|"Blues"|"Blues"|"Blues"|"Blues"|"Blues"|"Blues"|"Blues"|"Teals & Turquoises"|"Teals & Turquoises"|"Teals & Turquoises"|"Teals & Turquoises"|"Teals & Turquoises"|"Greens"|"Greens"|"Greens"|"Greens"|"Greens"|"Greens"|"Greens"|"Greens"|"Greens"|"Greens"|"Greens"|"Flesh & Skin Tones"|"Flesh & Skin Tones"|"Flesh & Skin Tones"|"Bone, Tans & Browns"|"Bone, Tans & Browns"|"Bone, Tans & Browns"|"Bone, Tans & Browns"|"Bone, Tans & Browns"|"Bone, Tans & Browns"|"Bone, Tans & Browns"|"Whites, Greys & Blacks"|"Whites, Greys & Blacks"|"Whites, Greys & Blacks"|"Whites, Greys & Blacks"|"Whites, Greys & Blacks"|"Whites, Greys & Blacks"|"Whites, Greys & Blacks"|"Technical / Medium"
+[HEX] = "#FBAD18"|"#F9A01B"|"#DB7F0C"|"#AB7709"|"#6C4C00"|"#D64A28"|"#94300E"|"#C01823"|"#860B0E"|"#4B0402"|"#A70063"|"#60001C"|"#590048"|"#896F8E"|"#7A3F6E"|"#2B0E42"|"#27004B"|"#07074E"|"#009EDE"|"#4394A8"|"#1C7E92"|"#003B54"|"#003B70"|"#00416B"|"#003C77"|"#00325F"|"#091948"|"#000A13"|"#4C838A"|"#005A70"|"#005862"|"#004F63"|"#005959"|"#00A237"|"#2B621D"|"#145F1F"|"#718025"|"#6B7711"|"#005E26"|"#00591E"|"#004E1E"|"#004B20"|"#145D2E"|"#00110F"|"#9F4639"|"#98615B"|"#724E3C"|"#A4966F"|"#706542"|"#694C29"|"#613B1F"|"#4F4135"|"#432822"|"#3E1A17"|"#A5BED4"|"#25698A"|"#1F486B"|"#3E3B39"|"#212121"|"#232324"|"#171717"|"#FFFFFF"
+
+; --- 1. Card Background & Subtle Border ---
+RECTANGLE = 1-62, 0, 0, 7.0, 8.0, #FAFAFA, #CCCCCC, 0.03
+
+; --- 2. Paint Name & Colour Family ---
+FONT = Arial, 12, B, #111111
+TEXT = 1-62, [NAME], 0.2, 0.2, 6.6, 0.7, CENTER, CENTER
+
+FONT = Arial, 8, I, #666666
+TEXT = 1-62, [FAMILY], 0.2, 0.85, 6.6, 0.45, CENTER, CENTER
+
+; --- 3. Digital Colour Swatch & Hex Code ---
+RECTANGLE = 1-62, 1.0, 1.4, 5.0, 1.6, [HEX], [hex], 0.03
+
+FONT = Arial, 8, N, #444444
+TEXT = 1-62, [HEX], 0.2, 3.05, 6.6, 0.4, CENTER, CENTER
+
+; --- 4. 32mm x 32mm (3.2cm x 3.2cm) Physical Sample Box ---
+RECTANGLE = 1-62, 1.9, 3.7, 3.2, 3.2, #FFFFFF, #222222, 0.05
+
+FONT = Arial, 7, N, #999999
+TEXT = 1-62, "32mm x 32mm", 1.9, 3.7, 3.2, 3.2, CENTER, CENTER
